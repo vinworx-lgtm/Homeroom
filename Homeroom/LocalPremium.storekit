@@ -1,0 +1,53 @@
+{
+  "identifier" : "A2A09D10",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_applicationInternalID" : "",
+    "_developerTeamID" : "",
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "A2A09D12",
+      "localizations" : [
+        {
+          "description" : "Premium access to Homeroom features.",
+          "displayName" : "Homeroom Premium",
+          "locale" : "en_US"
+        }
+      ],
+      "name" : "Homeroom Premium",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "6.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "A2A09D11",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Homeroom Premium, billed monthly.",
+              "displayName" : "Homeroom Premium Monthly",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "com.example.homeroom.premium.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Homeroom Premium Monthly",
+          "subscriptionGroupID" : "A2A09D12",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 2,
+    "minor" : 0
+  }
+}
